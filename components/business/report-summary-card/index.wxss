@@ -1,0 +1,79 @@
+.report-card {
+  padding: 28rpx;
+  border-radius: 32rpx;
+  background: #f8f5ef;
+  box-shadow: 0 16rpx 40rpx rgba(42, 87, 74, 0.10);
+}
+
+.report-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.report-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #1f2d2a;
+}
+
+.report-range {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #7b8a86;
+}
+
+.report-badge {
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+  background: #fff4db;
+  color: #9b7a24;
+  font-size: 20rpx;
+}
+
+.metric-list {
+  display: flex;
+  margin-top: 26rpx;
+}
+
+.report-hero-strip {
+  margin-top: 20rpx;
+  height: 120rpx;
+  border-radius: 24rpx;
+  background: linear-gradient(135deg, #eff8f4 0%, #fff6e7 100%);
+}
+
+.metric-item {
+  flex: 1;
+}
+
+.metric-label {
+  font-size: 22rpx;
+  color: #7b8a86;
+}
+
+.metric-score {
+  margin-top: 10rpx;
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #16a085;
+}
+
+.metric-trend {
+  margin-top: 8rpx;
+  font-size: 20rpx;
+  color: #97a59f;
+}
+
+.report-action {
+  margin-top: 24rpx;
+  height: 72rpx;
+  border-radius: 999rpx;
+  background: #16a085;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  font-weight: 600;
+}

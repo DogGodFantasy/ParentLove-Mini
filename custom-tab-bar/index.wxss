@@ -1,0 +1,58 @@
+.custom-tabbar-shell {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0;
+  background: transparent;
+  z-index: 99;
+}
+
+.custom-tabbar {
+  position: relative;
+  height: calc(108rpx + env(safe-area-inset-bottom));
+  padding-top: 8rpx;
+  padding-bottom: env(safe-area-inset-bottom);
+  border-radius: 0;
+  background: #fffdf9;
+  box-shadow: 0 -8rpx 28rpx rgba(42, 87, 74, 0.08);
+  border-top: 1rpx solid #edf0ed;
+  display: flex;
+}
+
+.custom-tabbar::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 14rpx;
+  width: 88rpx;
+  height: 8rpx;
+  margin-left: -44rpx;
+  border-radius: 999rpx;
+  background: #e5efea;
+}
+
+.tabbar-item {
+  flex: 1;
+  height: 100rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tabbar-icon {
+  width: 46rpx;
+  height: 46rpx;
+}
+
+.tabbar-text {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8a8a8a;
+}
+
+.tabbar-item.active .tabbar-text {
+  color: #16a085;
+  font-weight: 600;
+}

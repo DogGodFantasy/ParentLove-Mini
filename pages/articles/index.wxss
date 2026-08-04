@@ -1,0 +1,16 @@
+.articles-page { min-height:100vh; background:#f7f3ec; padding:88rpx 24rpx calc(130rpx + env(safe-area-inset-bottom)); }
+.articles-title { font-size:56rpx; font-weight:800; color:#1f1f1f; }
+.articles-subtitle { margin-top:8rpx; font-size:28rpx; color:#67625d; }
+.category-scroll { margin-top:24rpx; white-space:nowrap; }
+.category-item { display:inline-flex; align-items:center; height:58rpx; padding:0 22rpx; margin-right:12rpx; border-radius:999rpx; background:#efece6; color:#5f5954; font-size:24rpx; }
+.category-item.active { background:#2ea896; color:#fff; }
+.article-list { margin-top:18rpx; background:#fff; border-radius:24rpx; padding:10rpx 20rpx; }
+.article-card { display:flex; padding:18rpx 0; border-bottom:1rpx solid #f1ece5; }
+.article-card:last-child { border-bottom:none; }
+.article-cover { width:180rpx; height:120rpx; border-radius:18rpx; margin-right:16rpx; background:#eee; }
+.article-content { flex:1; }
+.article-title { font-size:34rpx; font-weight:700; color:#222; line-height:1.4; }
+.article-desc { margin-top:8rpx; font-size:25rpx; color:#6f6a65; line-height:1.4; }
+.article-meta { margin-top:10rpx; display:flex; align-items:center; }
+.article-tag { padding:4rpx 10rpx; border-radius:999rpx; font-size:22rpx; color:#2e9f91; background:#e8f6f3; }
+.article-read { margin-left:12rpx; font-size:22rpx; color:#a8a19a; }

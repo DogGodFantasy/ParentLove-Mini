@@ -1,0 +1,61 @@
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18rpx;
+}
+
+.action-card {
+  min-height: 176rpx;
+  padding: 18rpx 20rpx;
+  background: #f8f5ef;
+  border-radius: 28rpx;
+  box-shadow: 0 14rpx 32rpx rgba(42, 87, 74, 0.08);
+}
+
+.action-card-main {
+  min-height: 136rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.action-visual-image {
+  width: 124rpx;
+  height: 104rpx;
+  flex: 0 0 124rpx;
+}
+
+.action-visual {
+  width: 124rpx;
+  height: 104rpx;
+  flex: 0 0 124rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-visual-fallback {
+  color: #16a085;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.action-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.action-title {
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1f2d2a;
+}
+
+.action-desc {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  line-height: 1.5;
+  color: #7b8a86;
+}

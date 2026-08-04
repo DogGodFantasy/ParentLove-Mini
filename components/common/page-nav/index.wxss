@@ -1,0 +1,52 @@
+.page-nav {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20rpx;
+}
+
+.page-nav-back {
+  width: 68rpx;
+  height: 68rpx;
+  margin-right: 18rpx;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 8rpx 24rpx rgba(63, 77, 71, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.page-nav-arrow {
+  width: 18rpx;
+  height: 18rpx;
+  border-left: 4rpx solid #35564d;
+  border-bottom: 4rpx solid #35564d;
+  transform: rotate(45deg);
+  margin-left: 8rpx;
+}
+
+.page-nav-copy {
+  flex: 1;
+  padding-top: 2rpx;
+}
+
+.page-nav-label {
+  font-size: 20rpx;
+  color: #16a085;
+}
+
+.page-nav-title {
+  margin-top: 4rpx;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1f2d2a;
+  line-height: 1.3;
+}
+
+.page-nav-subtitle {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #7b8a86;
+  line-height: 1.5;
+}

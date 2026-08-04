@@ -1,0 +1,130 @@
+.child-edit-hero {
+  margin-top: 24rpx;
+  padding: 28rpx;
+  background: linear-gradient(135deg, #fffdf8 0%, #eef8f4 100%);
+}
+
+.hero-kicker {
+  font-size: 22rpx;
+  color: #16a085;
+  font-weight: 700;
+}
+
+.hero-title {
+  margin-top: 8rpx;
+  font-size: 34rpx;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #1f2d2a;
+}
+
+.hero-desc {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #72817c;
+}
+
+.form-card {
+  margin-top: 28rpx;
+  padding: 28rpx 24rpx;
+}
+
+.field-block {
+  margin-bottom: 28rpx;
+}
+
+.field-block:last-child {
+  margin-bottom: 0;
+}
+
+.field-label {
+  margin-bottom: 14rpx;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #35564d;
+}
+
+.required {
+  color: #f08a4b;
+}
+
+.form-input,
+.form-textarea,
+.picker-field {
+  width: 100%;
+  border-radius: 18rpx;
+  background: #f4f8f6;
+  font-size: 26rpx;
+  line-height: 1.5;
+  color: #1f2d2a;
+}
+
+.form-input,
+.picker-field {
+  height: 88rpx;
+  padding: 0 20rpx;
+}
+
+.form-input {
+  line-height: 88rpx;
+}
+
+.picker-field {
+  display: flex;
+  align-items: center;
+  color: #96a29d;
+}
+
+.picker-field.filled {
+  color: #1f2d2a;
+}
+
+.form-textarea {
+  height: 220rpx;
+  padding: 20rpx;
+}
+
+.form-textarea-notes {
+  height: 168rpx;
+}
+
+.gender-row {
+  display: flex;
+  align-items: stretch;
+}
+
+.gender-chip {
+  flex: 1;
+  min-height: 104rpx;
+  padding: 0 24rpx;
+  border-radius: 22rpx;
+  background: #f4f8f6;
+  color: #60736c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.gender-chip + .gender-chip {
+  margin-left: 16rpx;
+}
+
+.gender-chip.active {
+  background: #eaf7f2;
+  color: #16a085;
+  border: 2rpx solid #bfe6db;
+}
+
+.gender-title {
+  font-size: 28rpx;
+  line-height: 36rpx;
+  font-weight: 800;
+}
+
+.gender-subtitle {
+  margin-top: 6rpx;
+  font-size: 20rpx;
+  color: #8a9994;
+}

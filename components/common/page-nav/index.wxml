@@ -1,0 +1,10 @@
+<view class="page-nav">
+  <view class="page-nav-back" bindtap="onBack">
+    <view class="page-nav-arrow"></view>
+  </view>
+  <view class="page-nav-copy">
+    <view class="page-nav-label">返回上一页</view>
+    <view class="page-nav-title">{{title}}</view>
+    <view wx:if="{{subtitle}}" class="page-nav-subtitle">{{subtitle}}</view>
+  </view>
+</view>

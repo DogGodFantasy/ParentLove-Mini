@@ -1,0 +1,18 @@
+<view class="report-card" bindtap="onTap">
+  <view class="report-head">
+    <view>
+      <view class="report-title">本周报告</view>
+      <view class="report-range">{{report.rangeLabel}}</view>
+    </view>
+    <view class="report-badge">成长中</view>
+  </view>
+  <view class="report-hero-strip"></view>
+  <view class="metric-list">
+    <view wx:for="{{report.metrics}}" wx:key="key" class="metric-item">
+      <view class="metric-label">{{item.label}}</view>
+      <view class="metric-score">{{item.score}}%</view>
+      <view class="metric-trend">{{item.trendText}}</view>
+    </view>
+  </view>
+  <view class="report-action">查看本周报告</view>
+</view>

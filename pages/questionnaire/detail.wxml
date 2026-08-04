@@ -1,0 +1,14 @@
+<view class="safe-page">
+  <view class="page-shell" wx:if="{{detail}}">
+    <page-nav title="{{detail.title}}" subtitle="把最近的真实感受写下来就可以" fallbackUrl="/pages/questionnaire/list"></page-nav>
+    <view class="form-card card-panel">
+      <view wx:for="{{detail.questions}}" wx:key="key" class="question-block">
+        <view class="question-title">{{item.title}}</view>
+        <textarea class="form-textarea" data-key="{{item.key}}" bindinput="onInput"></textarea>
+      </view>
+    </view>
+    <view class="section-block">
+      <view class="primary-pill" bindtap="onSubmit">提交问卷</view>
+    </view>
+  </view>
+</view>

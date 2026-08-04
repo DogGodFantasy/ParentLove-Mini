@@ -1,0 +1,28 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <view class="profile-head card-surface">
+      <image class="profile-avatar-image" src="{{user.avatarSrc}}" mode="aspectFill"></image>
+      <view class="profile-copy">
+        <view class="profile-name">{{user.nickname}}</view>
+        <view class="profile-slogan">{{user.slogan}}</view>
+      </view>
+    </view>
+
+    <view class="section-block">
+      <report-summary-card report="{{report}}" bind:tap="onTapReport"></report-summary-card>
+    </view>
+
+    <view wx:for="{{menuGroups}}" wx:key="title" class="section-block">
+      <section-header title="{{item.title}}"></section-header>
+      <view class="profile-group card-surface">
+        <view wx:for="{{item.items}}" wx:key="title" class="plain-list-item profile-menu-item" data-url="{{item.url}}" bindtap="onTapMenu">
+          <view>
+            <view class="plain-list-title">{{item.title}}</view>
+            <view class="plain-list-desc">{{item.desc}}</view>
+          </view>
+          <view class="profile-menu-arrow">></view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,4 @@
+.mood { width: 120rpx; height: 112rpx; border-radius: 24rpx; background: #fff; border: 1rpx solid #efe7dc; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.mood.active { background: #e8f6f3; border-color: #2ea896; }
+.icon { font-size: 30rpx; }
+.text { margin-top: 6rpx; font-size: 22rpx; color: #6f675f; }

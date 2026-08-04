@@ -1,0 +1,18 @@
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #1f2d2a;
+}
+
+.section-action {
+  font-size: 24rpx;
+  color: #7b8a86;
+  padding: 8rpx 0 8rpx 12rpx;
+}

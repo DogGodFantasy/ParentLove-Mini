@@ -1,0 +1,25 @@
+<view wx:if="{{item.isAddCard}}" class="goal-card goal-add-card" bindtap="onAdd">
+  <view class="goal-add-mark">+</view>
+  <view class="goal-title">添加目标</view>
+  <view class="goal-tip">最多可以设置 3 个本周目标</view>
+</view>
+
+<view wx:else class="goal-card">
+  <view class="goal-title">{{item.title}}</view>
+  <view class="goal-ring-wrap">
+    <view class="goal-ring {{item.ringOverHalf ? 'over-half' : ''}}">
+      <view class="goal-ring-half right">
+        <view class="goal-ring-fill" style="transform: rotate({{item.ringRightDegree}}deg);"></view>
+      </view>
+      <view class="goal-ring-half left">
+        <view class="goal-ring-fill" style="transform: rotate({{item.ringLeftDegree}}deg);"></view>
+      </view>
+      <view class="goal-ring-core">
+        <view class="goal-percent">{{item.percent || item.progressPercent || 0}}%</view>
+      </view>
+    </view>
+  </view>
+  <view class="goal-progress">{{item.currentValue}}/{{item.targetValue}}{{item.unit}}</view>
+  <view wx:if="{{item.loggedToday}}" class="goal-punch-btn inactive">已打卡</view>
+  <view wx:else class="goal-punch-btn active" catchtap="onPunch">打卡</view>
+</view>

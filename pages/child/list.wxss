@@ -1,0 +1,207 @@
+.child-list-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+}
+
+.child-list-card {
+  position: relative;
+  padding: 22rpx 22rpx 20rpx;
+  background: linear-gradient(180deg, #fffaf0 0%, #fff7ea 100%);
+}
+
+.child-card-head {
+  display: flex;
+  align-items: center;
+}
+
+.child-list-avatar {
+  width: 92rpx;
+  height: 92rpx;
+  border-radius: 50%;
+  margin-right: 18rpx;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.child-list-copy {
+  flex: 1;
+  min-width: 0;
+  padding-right: 78rpx;
+}
+
+.delete-child-button {
+  position: absolute;
+  top: 20rpx;
+  right: 22rpx;
+  z-index: 1;
+  padding: 8rpx 12rpx;
+  border-radius: 999rpx;
+  background: #fff0ed;
+  color: #c95f4d;
+  font-size: 21rpx;
+  line-height: 1.2;
+}
+
+.child-card-subtitle {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  line-height: 1.45;
+  color: #7e857c;
+}
+
+.current-chip {
+  margin-top: 8rpx;
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 12rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.78);
+  color: #168f76;
+  font-size: 20rpx;
+}
+
+.child-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10rpx 12rpx;
+  margin-top: 18rpx;
+}
+
+.child-detail-item {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+}
+
+.child-detail-label {
+  font-size: 19rpx;
+  color: #8b8a80;
+}
+
+.child-detail-value {
+  margin-top: 4rpx;
+  font-size: 24rpx;
+  line-height: 1.4;
+  color: #2a312d;
+  word-break: break-all;
+}
+
+.child-detail-block {
+  margin-top: 12rpx;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+}
+
+.child-detail-text {
+  margin-top: 6rpx;
+  font-size: 23rpx;
+  line-height: 1.55;
+  color: #2a312d;
+  word-break: break-word;
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 18rpx;
+}
+
+.mini-btn {
+  min-width: 116rpx;
+  height: 54rpx;
+  font-size: 20rpx;
+}
+
+.action-link {
+  margin-left: 14rpx;
+}
+
+.delete-modal-mask {
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 40rpx;
+  background: rgba(35, 43, 39, 0.42);
+}
+
+.delete-modal {
+  width: 100%;
+  max-width: 590rpx;
+  box-sizing: border-box;
+  padding: 38rpx 32rpx 30rpx;
+  background: #fffdf8;
+}
+
+.delete-modal-kicker {
+  color: #c95f4d;
+  font-size: 21rpx;
+}
+
+.delete-modal-title {
+  margin-top: 12rpx;
+  color: #28332e;
+  font-size: 32rpx;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.delete-modal-desc {
+  margin-top: 12rpx;
+  color: #7e857c;
+  font-size: 23rpx;
+  line-height: 1.65;
+}
+
+.delete-name-input {
+  height: 82rpx;
+  box-sizing: border-box;
+  margin-top: 26rpx;
+  padding: 0 22rpx;
+  border: 2rpx solid #eadfd2;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #28332e;
+  font-size: 27rpx;
+}
+
+.delete-modal-actions {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 30rpx;
+}
+
+.delete-cancel-button,
+.delete-confirm-button {
+  flex: 1;
+  padding: 19rpx 12rpx;
+  border-radius: 999rpx;
+  text-align: center;
+  font-size: 25rpx;
+  line-height: 1.2;
+}
+
+.delete-cancel-button {
+  background: #f5f1e9;
+  color: #657068;
+}
+
+.delete-confirm-button {
+  background: #c95f4d;
+  color: #ffffff;
+}
+
+.delete-confirm-button.is-disabled {
+  opacity: 0.62;
+}

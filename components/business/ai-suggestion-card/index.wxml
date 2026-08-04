@@ -1,0 +1,10 @@
+<view class="suggest-card">
+  <view class="suggest-label">AI 给出的建议</view>
+  <view class="suggest-title">{{suggestion.title}}</view>
+  <view class="suggest-text">{{suggestion.text}}</view>
+  <view class="suggest-actions">
+    <view class="suggest-btn" data-key="save" bindtap="onAction">保存为记录</view>
+    <view class="suggest-btn" data-key="goal" bindtap="onAction">加入本周目标</view>
+    <view class="suggest-btn" data-key="article" bindtap="onAction">推荐相关文章</view>
+  </view>
+</view>

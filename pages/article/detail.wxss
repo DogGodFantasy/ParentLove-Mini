@@ -1,0 +1,21 @@
+.detail-cover-image {
+  width: 100%;
+  height: 260rpx;
+  border-radius: 28rpx;
+  background: #eef5f1;
+}
+
+.detail-title {
+  margin-top: 26rpx;
+}
+
+.article-card {
+  margin-top: 24rpx;
+  padding: 28rpx;
+}
+
+.article-content {
+  font-size: 28rpx;
+  line-height: 1.8;
+  color: #35564d;
+}

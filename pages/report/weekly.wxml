@@ -1,0 +1,17 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="本周报告" subtitle="{{report.rangeLabel}}" fallbackUrl="/pages/profile/index"></page-nav>
+    <view class="section-block">
+      <report-summary-card report="{{report}}"></report-summary-card>
+    </view>
+    <view class="section-block metrics-card card-surface">
+      <view wx:for="{{report.metrics}}" wx:key="key" class="plain-list-item metric-row">
+        <view>
+          <view class="plain-list-title">{{item.label}}</view>
+          <view class="plain-list-desc">{{item.trendText}}</view>
+        </view>
+        <view class="plain-list-title">{{item.score}}%</view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,4 @@
+.ai-card { position: relative; border-radius: 36rpx; padding: 32rpx; background: linear-gradient(135deg, #ffffff 0%, #e8f6f3 100%); }
+.title { font-size: 34rpx; font-weight: 800; color: #2e2a26; }
+.desc { margin-top: 14rpx; font-size: 26rpx; line-height: 1.6; color: #6f675f; }
+.btn { margin-top: 20rpx; height: 74rpx; padding: 0 30rpx; border-radius: 999rpx; background: #2ea896; color: #fff; display: inline-flex; align-items: center; }

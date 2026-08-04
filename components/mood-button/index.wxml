@@ -1,0 +1,4 @@
+<view class="mood {{active ? 'active' : ''}}" bindtap="onTap">
+  <view class="icon">{{icon}}</view>
+  <view class="text">{{text}}</view>
+</view>

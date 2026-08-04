@@ -1,0 +1,16 @@
+.child-card {
+  width: 260rpx;
+  padding: 20rpx;
+  border-radius: 28rpx;
+  background: #fff;
+  border: 2rpx solid #efe7dc;
+  margin-right: 18rpx;
+}
+.child-card.active {
+  border-color: #2ea896;
+  box-shadow: 0 8rpx 24rpx rgba(46, 168, 150, 0.2);
+}
+.avatar { width: 72rpx; height: 72rpx; border-radius: 50%; background: #e8f6f3; }
+.name { margin-top: 12rpx; font-size: 30rpx; font-weight: 700; color: #2e2a26; }
+.meta { margin-top: 4rpx; font-size: 22rpx; color: #7a746e; }
+.tag { margin-top: 10rpx; display: inline-block; padding: 6rpx 12rpx; border-radius: 999rpx; background: #e8f6f3; font-size: 22rpx; color: #168978; }

@@ -1,0 +1,5 @@
+.app-card {
+  background: #fff;
+  border-radius: 32rpx;
+  box-shadow: 0 12rpx 36rpx rgba(82, 62, 42, 0.08);
+}

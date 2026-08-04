@@ -1,0 +1,32 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="{{goalId ? '编辑目标' : '新增目标'}}" subtitle="让目标足够小，才更容易开始" fallbackUrl="/pages/goal/list"></page-nav>
+
+    <view class="goal-child-card card-surface" wx:if="{{childInfo}}">
+      <image class="goal-child-avatar" src="{{childInfo.avatarSrc}}" mode="aspectFill"></image>
+      <view class="goal-child-copy">
+        <view class="goal-child-label">正在为这个孩子设置目标</view>
+        <view class="goal-child-name">{{childInfo.name}}</view>
+        <view class="goal-child-meta">{{childInfo.ageLabel || childInfo.age || ''}} · {{childInfo.grade || ''}}</view>
+      </view>
+    </view>
+
+    <view class="form-card card-panel">
+      <view class="field-block">
+        <view class="field-label">目标标题</view>
+        <input class="form-input" maxlength="16" placeholder="例如：每天阅读绘本" data-key="title" value="{{form.title}}" bindinput="onInput" />
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">本周完成次数</view>
+        <picker mode="selector" range="{{targetOptions}}" value="{{targetIndex}}" bindchange="onTargetChange">
+          <view class="picker-field filled">{{form.targetValue}} 次</view>
+        </picker>
+      </view>
+    </view>
+
+    <view class="section-block">
+      <view class="primary-pill" bindtap="onSubmit">保存目标</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,44 @@
+.profile-head {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+}
+
+.profile-avatar-image {
+  width: 108rpx;
+  height: 108rpx;
+  border-radius: 50%;
+  background: #eaf7f2;
+  flex-shrink: 0;
+}
+
+.profile-copy {
+  margin-left: 22rpx;
+  flex: 1;
+}
+
+.profile-name {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1f2d2a;
+}
+
+.profile-slogan {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #7b8a86;
+}
+
+.profile-group {
+  overflow: hidden;
+}
+
+.profile-menu-item {
+  padding-left: 28rpx;
+  padding-right: 28rpx;
+}
+
+.profile-menu-arrow {
+  font-size: 24rpx;
+  color: #9aa7a2;
+}

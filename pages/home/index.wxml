@@ -1,0 +1,71 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <view class="status-card card-surface" wx:if="{{startupError}}">
+      <view class="status-title">暂时无法进入小程序</view>
+      <view class="status-desc">后端服务还没有启动，当前无法完成登录。请先启动后端，再重新打开小程序。</view>
+      <view class="status-error">{{startupError}}</view>
+    </view>
+
+    <block wx:else>
+    <view class="hero card-surface">
+      <view class="hero-copy">
+        <view class="hero-title">{{greetingText}}，{{userName}}</view>
+        <view class="hero-desc">今天也是为孩子和自己慢慢蓄力的一天</view>
+      </view>
+      <image class="hero-image" src="{{heroImage}}" mode="aspectFit"></image>
+    </view>
+
+    <view class="section-block">
+      <section-header title="我的孩子" actionText="管理" bind:action="onManageChildren"></section-header>
+      <child-switcher list="{{children}}" currentId="{{currentChildId}}" bind:select="onSelectChild">
+        <view class="home-add-child-card" bindtap="onAddChild">
+          <view class="home-add-mark">+</view>
+          <view class="home-add-title">添加孩子</view>
+          <view class="home-add-desc">创建新的成长档案</view>
+          <view class="home-add-tag">开始记录</view>
+        </view>
+      </child-switcher>
+    </view>
+
+    <view class="section-block">
+      <section-header title="今天想处理什么？"></section-header>
+      <action-grid items="{{quickActions}}" bind:tap="onTapQuickAction"></action-grid>
+    </view>
+
+    <view class="section-block">
+      <section-header title="本周目标 Dashboard" actionText="目标管理" bind:action="onManageGoals"></section-header>
+      <scroll-view class="goal-scroll" scroll-x enable-flex>
+        <goal-progress-card wx:for="{{goalCards}}" wx:key="id" item="{{item}}" bind:punch="onOpenGoalPunch" bind:add="onAddGoal"></goal-progress-card>
+      </scroll-view>
+    </view>
+
+    <view class="section-block" wx:if="{{questionnaireSummary}}">
+      <view class="banner card-surface" bindtap="onTapQuestionnaire">
+        <view class="banner-copy">
+          <view class="banner-label">比起命令孩子</view>
+          <view class="banner-title">我们也很在意你愿不愿意和我们聊聊？</view>
+          <view class="banner-desc">{{questionnaireSummary.statusText}}</view>
+          <view class="primary-pill banner-btn">开始填写</view>
+        </view>
+        <image class="banner-image" src="{{bannerImage}}" mode="aspectFit"></image>
+      </view>
+    </view>
+    </block>
+
+    <view wx:if="{{punchModalVisible}}" class="punch-mask" catchtap="onCloseGoalPunch">
+      <view class="punch-modal card-surface" catchtap="noop">
+        <view class="punch-child">
+          <image class="punch-child-avatar" src="{{currentChild.avatarSrc}}" mode="aspectFill"></image>
+          <view class="punch-child-copy">
+            <view class="punch-label">给 {{currentChild.name}} 打卡</view>
+            <view class="punch-title">{{selectedPunchGoal.title}}</view>
+          </view>
+        </view>
+        <textarea class="punch-note" maxlength="40" placeholder="备注可以为空，简单写一句今天的情况" value="{{punchNote}}" bindinput="onPunchNoteInput"></textarea>
+        <view class="primary-pill punch-submit {{punchSubmitting ? 'disabled' : ''}}" bindtap="onSubmitGoalPunch">
+          {{punchSubmitting ? '打卡中...' : '确认打卡'}}
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

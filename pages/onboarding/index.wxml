@@ -1,0 +1,42 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <view class="onboarding-card card-surface">
+      <view class="onboarding-title">完善你的信息</view>
+      <view class="onboarding-desc">只需要两项，我们就可以继续进入首页。</view>
+
+      <view class="field-block">
+        <view class="field-label">昵称</view>
+        <input
+          class="form-input"
+          value="{{form.nickname}}"
+          maxlength="6"
+          placeholder="请输入昵称"
+          placeholder-style="color:#96A29D;font-size:26rpx;"
+          bindinput="onInput"
+        />
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">身份</view>
+        <view class="avatar-grid">
+          <view
+            wx:for="{{avatarOptions}}"
+            wx:key="value"
+            class="avatar-card {{form.gender === item.value ? 'active' : ''}}"
+            data-value="{{item.value}}"
+            bindtap="onSelectGender"
+          >
+            <image class="avatar-image" src="{{item.image}}" mode="aspectFit"></image>
+            <view class="avatar-label">{{item.label}}</view>
+          </view>
+        </view>
+      </view>
+
+      <view class="error-text" wx:if="{{errorMessage}}">{{errorMessage}}</view>
+
+      <view class="primary-pill submit-pill {{submitting ? 'disabled' : ''}}" bindtap="onSubmit">
+        {{submitting ? '提交中...' : '提交'}}
+      </view>
+    </view>
+  </view>
+</view>

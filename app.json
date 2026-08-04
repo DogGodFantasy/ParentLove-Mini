@@ -1,0 +1,64 @@
+{
+  "pages": [
+    "pages/launch/index",
+    "pages/home/index",
+    "pages/onboarding/index",
+    "pages/startup-error/index",
+    "pages/ai/index",
+    "pages/community/index",
+    "pages/profile/index",
+    "pages/child/list",
+    "pages/child/edit",
+    "pages/goal/list",
+    "pages/goal/edit",
+    "pages/questionnaire/list",
+    "pages/questionnaire/detail",
+    "pages/report/weekly",
+    "pages/report/list",
+    "pages/article/detail",
+    "pages/settings/index",
+    "pages/feedback/index"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#F8F5EF",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#8A8A8A",
+    "selectedColor": "#16A085",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/ai/index",
+        "text": "AI"
+      },
+      {
+        "pagePath": "pages/community/index",
+        "text": "社区"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {
+    "page-nav": "/components/common/page-nav/index",
+    "empty-state": "/components/common/empty-state/index",
+    "section-header": "/components/common/section-header/index",
+    "child-switcher": "/components/business/child-switcher/index",
+    "action-grid": "/components/business/action-grid/index",
+    "goal-progress-card": "/components/business/goal-progress-card/index",
+    "article-list-item": "/components/business/article-list-item/index",
+    "report-summary-card": "/components/business/report-summary-card/index",
+    "ai-suggestion-card": "/components/business/ai-suggestion-card/index"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

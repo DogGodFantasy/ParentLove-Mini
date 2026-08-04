@@ -1,0 +1,11 @@
+.page-shell {
+}
+
+.metrics-card {
+  overflow: hidden;
+}
+
+.metric-row {
+  padding-left: 28rpx;
+  padding-right: 28rpx;
+}

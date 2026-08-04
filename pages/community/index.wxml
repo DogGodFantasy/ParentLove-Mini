@@ -1,0 +1,30 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <view class="community-hero card-surface">
+      <view class="page-title">社区</view>
+      <view class="page-subtitle">科学育儿，温暖陪伴，一起成长</view>
+    </view>
+
+    <view class="search-bar card-surface">
+      <input class="search-input" placeholder="搜索文章主题" value="{{keyword}}" bindinput="onInput" />
+      <view class="search-btn" bindtap="onSearch">搜索</view>
+    </view>
+
+    <scroll-view class="category-scroll section-block" scroll-x enable-flex>
+      <view
+        wx:for="{{categories}}"
+        wx:key="id"
+        class="category-chip {{item.id === activeCategoryId ? 'active' : ''}}"
+        data-id="{{item.id}}"
+        data-label="{{item.label}}"
+        bindtap="onCategoryTap"
+      >
+        {{item.label}}
+      </view>
+    </scroll-view>
+
+    <view class="article-list section-block">
+      <article-list-item wx:for="{{articles}}" wx:key="id" item="{{item}}" bind:tap="onTapArticle"></article-list-item>
+    </view>
+  </view>
+</view>

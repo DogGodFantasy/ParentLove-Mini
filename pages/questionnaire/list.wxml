@@ -1,0 +1,14 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="家长问卷" subtitle="通过几个问题，帮自己看清本周最重要的关注点" fallbackUrl="/pages/profile/index"></page-nav>
+    <view class="section-block plain-list">
+      <view wx:for="{{list}}" wx:key="id" class="plain-list-item" data-id="{{item.id}}" bindtap="onTapItem">
+        <view>
+          <view class="plain-list-title">{{item.title}}</view>
+          <view class="plain-list-desc">{{item.statusText}} · {{item.questionCount}} 题</view>
+        </view>
+        <view class="plain-list-desc">></view>
+      </view>
+    </view>
+  </view>
+</view>

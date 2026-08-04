@@ -1,0 +1,13 @@
+<view class="safe-page" wx:if="{{article}}">
+  <view class="page-shell">
+    <page-nav title="文章详情" subtitle="{{article.categoryName}} · {{article.viewCount}} 阅读" fallbackUrl="/pages/community/index"></page-nav>
+    <image class="detail-cover-image" src="{{article.coverImage}}" mode="aspectFill"></image>
+    <view class="page-title detail-title">{{article.title}}</view>
+    <view class="article-card card-surface">
+      <view class="article-content">{{article.content}}</view>
+    </view>
+    <view class="section-block">
+      <view class="primary-pill" bindtap="onFavorite">收藏这篇内容</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,11 @@
+<view class="article-item" bindtap="onTap">
+  <image class="article-cover-image" src="{{item.coverImage}}" mode="aspectFill"></image>
+  <view class="article-body">
+    <view class="article-title">{{item.title}}</view>
+    <view class="article-summary">{{item.summary}}</view>
+    <view class="article-meta">
+      <view class="article-tag">{{item.categoryName}}</view>
+      <view class="article-views">{{item.viewCount}} 阅读</view>
+    </view>
+  </view>
+</view>

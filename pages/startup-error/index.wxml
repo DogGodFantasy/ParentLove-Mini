@@ -1,0 +1,8 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <view class="error-card card-surface">
+      <view class="error-title">无法连接到服务器</view>
+      <view class="error-desc">{{message}}</view>
+    </view>
+  </view>
+</view>

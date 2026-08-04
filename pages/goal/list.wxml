@@ -1,0 +1,30 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="目标管理" subtitle="把本周最想坚持的几件小事看清楚" fallbackUrl="/pages/profile/index"></page-nav>
+
+    <view class="goal-child-card card-surface" wx:if="{{childInfo}}">
+      <image class="goal-child-avatar" src="{{childInfo.avatarSrc}}" mode="aspectFill"></image>
+      <view class="goal-child-copy">
+        <view class="goal-child-label">当前孩子的目标</view>
+        <view class="goal-child-name">{{childInfo.name}}</view>
+        <view class="goal-child-meta">{{childInfo.ageLabel || childInfo.age || ''}} · {{childInfo.grade || ''}}</view>
+      </view>
+    </view>
+
+    <view class="section-block goal-list">
+      <view wx:for="{{list}}" wx:key="id" class="goal-list-card card-surface">
+        <view class="goal-list-main">
+          <view class="plain-list-title">{{item.title}}</view>
+          <view class="plain-list-desc">{{item.currentValue}}/{{item.targetValue}}{{item.unit}} · {{item.percent || item.progressPercent || 0}}%</view>
+        </view>
+        <view class="row-actions">
+          <view class="plain-list-desc action-link" data-id="{{item.id}}" bindtap="onProgress">打卡</view>
+          <view class="plain-list-desc action-link" data-id="{{item.id}}" bindtap="onEdit">编辑</view>
+        </view>
+      </view>
+    </view>
+    <view class="section-block">
+      <view class="primary-pill" bindtap="onAdd">新增目标</view>
+    </view>
+  </view>
+</view>

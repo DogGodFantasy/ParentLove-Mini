@@ -1,0 +1,68 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="我的孩子" subtitle="选择当前孩子或补充资料" fallbackUrl="/pages/profile/index"></page-nav>
+    <view class="section-block child-list-grid">
+      <view wx:for="{{list}}" wx:key="id" class="child-list-card card-surface">
+        <view class="delete-child-button" data-id="{{item.id}}" bindtap="onDelete">删除</view>
+        <view class="child-card-head">
+          <image class="child-list-avatar" src="{{item.avatarSrc}}" mode="aspectFill"></image>
+          <view class="child-list-copy">
+            <view class="plain-list-title">{{item.name}}</view>
+            <view class="child-card-subtitle">{{item.currentFocus || '当前暂无关注点'}}</view>
+            <view wx:if="{{item.id === currentChildId}}" class="current-chip">当前使用</view>
+          </view>
+        </view>
+
+        <view class="child-detail-grid">
+          <view class="child-detail-item">
+            <view class="child-detail-label">性别</view>
+            <view class="child-detail-value">{{item.genderLabel || '未填写'}}</view>
+          </view>
+          <view class="child-detail-item">
+            <view class="child-detail-label">年级</view>
+            <view class="child-detail-value">{{item.grade || '未填写'}}</view>
+          </view>
+          <view class="child-detail-item">
+            <view class="child-detail-label">生日</view>
+            <view class="child-detail-value">{{item.birthdayLabel || '未填写'}}</view>
+          </view>
+          <view class="child-detail-item">
+            <view class="child-detail-label">年龄</view>
+            <view class="child-detail-value">{{item.ageLabel || '未填写'}}</view>
+          </view>
+        </view>
+
+        <view class="child-detail-block">
+          <view class="child-detail-label">关注点</view>
+          <view class="child-detail-text">{{item.currentFocus || '当前暂无关注点'}}</view>
+        </view>
+
+        <view class="child-detail-block">
+          <view class="child-detail-label">备注</view>
+          <view class="child-detail-text">{{item.notes || '暂无备注'}}</view>
+        </view>
+
+        <view class="row-actions">
+          <view class="outline-pill mini-btn" data-id="{{item.id}}" bindtap="onUse">{{item.id === currentChildId ? "当前使用" : "设为当前"}}</view>
+          <view class="plain-list-desc action-link" data-id="{{item.id}}" bindtap="onEdit">编辑</view>
+        </view>
+      </view>
+    </view>
+    <view class="section-block">
+      <view class="primary-pill" bindtap="onAdd">添加孩子</view>
+    </view>
+  </view>
+
+  <view wx:if="{{showDeleteModal}}" class="delete-modal-mask" catchtap="onCancelDelete">
+    <view class="delete-modal card-surface" catchtap="onStopPropagation">
+      <view class="delete-modal-kicker">删除孩子档案</view>
+      <view class="delete-modal-title">请输入“{{deleteTarget.name}}”确认删除</view>
+      <view class="delete-modal-desc">删除后将无法恢复该孩子的档案和关联数据。</view>
+      <input class="delete-name-input" value="{{deleteName}}" maxlength="12" placeholder="请输入孩子姓名" placeholder-style="color:#96A29D;" bindinput="onDeleteNameInput" bindblur="onDeleteNameInput" />
+      <view class="delete-modal-actions">
+        <view class="delete-cancel-button" bindtap="onCancelDelete">取消</view>
+        <view class="delete-confirm-button {{deleting ? 'is-disabled' : ''}}" bindtap="onConfirmDelete">{{deleting ? '删除中...' : '确认删除'}}</view>
+      </view>
+    </view>
+  </view>
+</view>

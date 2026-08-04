@@ -1,0 +1,6 @@
+<view class="child-card {{active ? 'active' : ''}}" bindtap="onTap">
+  <image class="avatar" src="{{child.avatar}}" mode="aspectFill" />
+  <view class="name">{{child.name}}</view>
+  <view class="meta">{{child.age}}｜{{child.grade}}</view>
+  <view class="tag">{{child.tag}}</view>
+</view>

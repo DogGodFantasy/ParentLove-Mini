@@ -1,0 +1,11 @@
+page,
+view,
+text,
+button,
+input,
+textarea,
+scroll-view,
+image {
+  margin: 0;
+  padding: 0;
+}

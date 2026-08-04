@@ -1,0 +1,19 @@
+<view class="articles-page">
+  <view class="articles-title">育儿文章</view>
+  <view class="articles-subtitle">科学育儿 · 温暖陪伴 · 一起成长</view>
+
+  <scroll-view class="category-scroll" scroll-x>
+    <view wx:for="{{categories}}" wx:key="*this" class="category-item {{currentCategory === item ? 'active' : ''}}" data-category="{{item}}" bindtap="onSelectCategory">{{item}}</view>
+  </scroll-view>
+
+  <view class="article-list">
+    <view wx:for="{{list}}" wx:key="id" class="article-card" bindtap="onTapArticle">
+      <image class="article-cover" src="{{item.cover}}" mode="aspectFill" />
+      <view class="article-content">
+        <view class="article-title">{{item.title}}</view>
+        <view class="article-desc">{{item.desc}}</view>
+        <view class="article-meta"><text class="article-tag">{{item.tag}}</text><text class="article-read">{{item.readCount}} 阅读</text></view>
+      </view>
+    </view>
+  </view>
+</view>

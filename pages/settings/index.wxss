@@ -1,0 +1,28 @@
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.settings-row {
+  min-height: 96rpx;
+  padding: 24rpx 28rpx;
+  border-bottom: none;
+}
+
+.toggle-state {
+  width: 72rpx;
+  height: 40rpx;
+  border-radius: 999rpx;
+  background: #e2e8e4;
+  color: #688078;
+  font-size: 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle-state.on {
+  background: #16a085;
+  color: #ffffff;
+}

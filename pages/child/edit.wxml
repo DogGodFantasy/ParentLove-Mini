@@ -1,0 +1,64 @@
+<view class="safe-page child-edit-page">
+  <view class="page-shell">
+    <page-nav title="{{childId ? '编辑孩子' : '添加孩子'}}" subtitle="姓名、性别、生日和年级会用于后续目标与报告" fallbackUrl="/pages/child/list"></page-nav>
+
+    <view class="child-edit-hero card-surface">
+      <view class="hero-kicker">成长档案</view>
+      <view class="hero-title">{{childId ? '更新孩子的信息' : '创建一个新的孩子档案'}}</view>
+      <view class="hero-desc">先填核心信息，关注点和备注可以帮助我们更好地理解孩子当前阶段。</view>
+    </view>
+
+    <view class="form-card card-panel">
+      <view class="field-block">
+        <view class="field-label">姓名 <text class="required">*</text></view>
+        <input class="form-input" maxlength="4" placeholder="2-4个字符" placeholder-style="color:#96A29D;font-size:26rpx;" value="{{form.name}}" bindinput="onNameInput" bindblur="onNameInput" />
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">性别</view>
+        <view class="gender-row">
+          <view class="gender-chip {{form.gender == 0 ? 'active' : ''}}" data-value="0" bindtap="onSelectGender">
+            <view class="gender-title">女孩</view>
+            <view class="gender-subtitle">温柔小档案</view>
+          </view>
+          <view class="gender-chip {{form.gender == 1 ? 'active' : ''}}" data-value="1" bindtap="onSelectGender">
+            <view class="gender-title">男孩</view>
+            <view class="gender-subtitle">勇敢小档案</view>
+          </view>
+        </view>
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">出生日期 <text class="required">*</text></view>
+        <picker mode="date" value="{{pickerBirthdayValue}}" bindchange="onBirthdayChange">
+          <view class="picker-field {{form.birthday ? 'filled' : ''}}">
+            {{displayedBirthday || '请选择出生日期'}}
+          </view>
+        </picker>
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">当前年级</view>
+        <picker mode="selector" range="{{gradeOptions}}" value="{{gradeIndex}}" bindchange="onGradeChange">
+          <view class="picker-field {{form.grade ? 'filled' : ''}}">
+            {{form.grade || '请选择当前年级'}}
+          </view>
+        </picker>
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">关注点</view>
+        <textarea class="form-textarea" placeholder="例如：作业拖延、情绪表达、亲子沟通" placeholder-style="color:#96A29D;font-size:26rpx;" data-key="currentFocus" value="{{form.currentFocus}}" bindinput="onInput"></textarea>
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">备注</view>
+        <textarea class="form-textarea form-textarea-notes" placeholder="例如：喜欢恐龙" placeholder-style="color:#96A29D;font-size:26rpx;" data-key="notes" value="{{form.notes}}" bindinput="onInput"></textarea>
+      </view>
+    </view>
+
+    <view class="section-block">
+      <view class="primary-pill" bindtap="onSubmit">保存资料</view>
+    </view>
+  </view>
+</view>

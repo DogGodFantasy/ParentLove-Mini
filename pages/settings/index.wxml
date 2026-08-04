@@ -1,0 +1,11 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="设置" subtitle="把提醒方式调整成更适合你的节奏" fallbackUrl="/pages/profile/index"></page-nav>
+    <view class="section-block settings-list">
+      <view wx:for="{{list}}" wx:key="key" class="plain-list-item settings-row card-surface" data-index="{{index}}" bindtap="onToggle">
+        <view class="plain-list-title">{{item.label}}</view>
+        <view class="toggle-state {{item.enabled ? 'on' : ''}}">{{item.enabled ? "开" : "关"}}</view>
+      </view>
+    </view>
+  </view>
+</view>

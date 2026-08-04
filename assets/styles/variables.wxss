@@ -1,0 +1,25 @@
+/* background */
+/* page-bg: #F8F5EF */
+/* page-bg-light: #FBF7EF */
+/* card-bg: #FFFFFF */
+/* brand */
+/* primary: #16A085 */
+/* primary-dark: #0E7F72 */
+/* primary-soft: #EAF7F2 */
+/* accent */
+/* accent-orange: #F6C85F */
+/* accent-orange-soft: #FFF4DB */
+/* text */
+/* text-main: #1F2D2A */
+/* text-sub: #7B8A86 */
+/* border */
+/* border-light: #EDF0ED */
+/* redesign */
+/* brand-soft: #E5F4EE */
+/* brand-deep: #148D7E */
+/* cream-bg: #F7F1E8 */
+/* cream-card: #FFFDF9 */
+/* warm-accent: #F6C98C */
+/* text-strong: #22312D */
+/* text-soft: #6F817B */
+/* shadow-card: 0 18rpx 40rpx rgba(42, 87, 74, 0.10) */

@@ -1,0 +1,19 @@
+.empty-state {
+  padding: 48rpx 32rpx;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 10rpx 32rpx rgba(63, 77, 71, 0.08);
+}
+
+.empty-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1f2d2a;
+}
+
+.empty-desc {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: #7b8a86;
+}

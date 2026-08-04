@@ -1,0 +1,40 @@
+<view class="safe-page ai-page">
+  <view class="ai-header">
+    <view class="page-title header-title">和 AI 聊聊</view>
+    <view class="page-subtitle header-subtitle">温暖陪伴 · 科学建议 · 随时倾听</view>
+    <view class="child-pill">{{childLabel}}</view>
+  </view>
+
+  <view class="ai-shell">
+    <view class="quick-tab-row">
+      <view
+        wx:for="{{quickTabs}}"
+        wx:key="*this"
+        class="quick-tab {{item === activeQuickTab ? 'active' : ''}}"
+        data-tab="{{item}}"
+        bindtap="onTapQuickTab"
+      >
+        {{item}}
+      </view>
+    </view>
+    <view class="status-text">{{statusText}}</view>
+
+    <view class="message-list">
+      <view wx:for="{{messages}}" wx:key="id" class="message-row {{item.role}}">
+        <image wx:if="{{item.role === 'assistant'}}" class="message-avatar-image" src="{{assistantAvatar}}" mode="aspectFill"></image>
+        <view class="message-bubble {{item.role}}">{{item.text}}</view>
+      </view>
+    </view>
+
+    <view class="prompt-group">
+      <view wx:for="{{quickPrompts}}" wx:key="*this" class="prompt-item" data-text="{{item}}" bindtap="onTapPrompt">{{item}}</view>
+    </view>
+
+    <ai-suggestion-card wx:if="{{suggestion}}" suggestion="{{suggestion}}" bind:action="onSuggestionAction"></ai-suggestion-card>
+  </view>
+
+  <view class="input-bar">
+    <input class="chat-input" placeholder="输入你想说的话..." value="{{inputValue}}" bindinput="onInput" />
+    <view class="send-btn" bindtap="onSend">发送</view>
+  </view>
+</view>

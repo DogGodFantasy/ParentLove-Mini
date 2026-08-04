@@ -1,0 +1,12 @@
+<view class="action-grid">
+  <view wx:for="{{items}}" wx:key="key" class="action-card" data-item="{{item}}" bindtap="onTap">
+    <view class="action-card-main">
+      <image wx:if="{{item.iconImage}}" class="action-visual-image" src="{{item.iconImage}}" mode="aspectFit"></image>
+      <view wx:else class="action-visual action-visual-fallback">{{item.iconText}}</view>
+      <view class="action-copy">
+        <view class="action-title">{{item.title}}</view>
+        <view class="action-desc">{{item.desc}}</view>
+      </view>
+    </view>
+  </view>
+</view>

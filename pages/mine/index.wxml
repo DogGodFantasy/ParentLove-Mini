@@ -1,0 +1,23 @@
+<view class="mine-page">
+  <view class="profile-card">
+    <image class="avatar" src="/assets/images/avatars/parent-avatar.png" mode="aspectFill" />
+    <view class="profile-info">
+      <view class="name">Lily</view>
+      <view class="slogan">陪伴孩子，也照顾好自己 🌿</view>
+    </view>
+    <view class="arrow">›</view>
+  </view>
+
+  <view class="banner">
+    <view class="banner-title">成为更从容的家长</view>
+    <view class="banner-desc">记录成长 · 获得支持 · 与爱同行</view>
+  </view>
+
+  <view class="menu-card">
+    <view wx:for="{{menuList}}" wx:key="*this" class="menu-item" data-text="{{item}}" bindtap="onTapMenu">
+      <view class="dot"></view>
+      <view class="menu-text">{{item}}</view>
+      <view class="menu-arrow">›</view>
+    </view>
+  </view>
+</view>

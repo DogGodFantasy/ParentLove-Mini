@@ -1,0 +1,16 @@
+.mine-page { min-height:100vh; background:linear-gradient(180deg,#e4f2ef,#f7f3ec 45%,#fff); padding:88rpx 24rpx calc(130rpx + env(safe-area-inset-bottom)); }
+.profile-card { display:flex; align-items:center; background:#dff1ed; border-radius:24rpx; padding:22rpx; }
+.avatar { width:104rpx; height:104rpx; border-radius:50%; background:#fff; }
+.profile-info { flex:1; margin-left:18rpx; }
+.name { font-size:50rpx; font-weight:800; }
+.slogan { margin-top:8rpx; font-size:28rpx; color:#4f5a57; }
+.arrow { font-size:36rpx; color:#4d5754; }
+.banner { margin-top:16rpx; border-radius:22rpx; padding:24rpx; background:linear-gradient(135deg,#fde8cc,#fff4e6); }
+.banner-title { font-size:42rpx; font-weight:800; color:#5b3c20; }
+.banner-desc { margin-top:8rpx; font-size:26rpx; color:#7f5f3e; }
+.menu-card { margin-top:18rpx; background:#fff; border-radius:24rpx; overflow:hidden; }
+.menu-item { height:92rpx; display:flex; align-items:center; padding:0 22rpx; border-bottom:1rpx solid #f4efea; }
+.menu-item:last-child { border-bottom:none; }
+.dot { width:10rpx; height:10rpx; border-radius:50%; background:#92c8be; margin-right:18rpx; }
+.menu-text { flex:1; font-size:31rpx; color:#232323; }
+.menu-arrow { font-size:32rpx; color:#a6a6a6; }

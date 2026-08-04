@@ -1,0 +1,153 @@
+.goal-card {
+  width: 220rpx;
+  height: 284rpx;
+  padding: 22rpx 20rpx;
+  border-radius: 24rpx;
+  background: #fffdf9;
+  box-shadow: 0 14rpx 30rpx rgba(42, 87, 74, 0.08);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.goal-title {
+  font-size: 25rpx;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #1f2d2a;
+  text-align: center;
+  white-space: normal;
+}
+
+.goal-ring-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 14rpx;
+}
+
+.goal-ring {
+  width: 102rpx;
+  height: 102rpx;
+  border-radius: 50%;
+  position: relative;
+  background: #edf2ef;
+  overflow: hidden;
+}
+
+.goal-ring-half {
+  position: absolute;
+  top: 0;
+  width: 51rpx;
+  height: 102rpx;
+  overflow: hidden;
+}
+
+.goal-ring-half.right {
+  right: 0;
+}
+
+.goal-ring-half.left {
+  left: 0;
+}
+
+.goal-ring-fill {
+  position: absolute;
+  top: 0;
+  width: 51rpx;
+  height: 102rpx;
+  background: #16a085;
+}
+
+.goal-ring-half.right .goal-ring-fill {
+  right: 51rpx;
+  border-radius: 102rpx 0 0 102rpx;
+  transform-origin: 100% 50%;
+}
+
+.goal-ring-half.left .goal-ring-fill {
+  left: 51rpx;
+  border-radius: 0 102rpx 102rpx 0;
+  transform-origin: 0 50%;
+}
+
+.goal-ring:not(.over-half) .goal-ring-half.left .goal-ring-fill {
+  display: none;
+}
+
+.goal-ring-core {
+  position: absolute;
+  left: 15rpx;
+  top: 15rpx;
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  background: #fffdf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.goal-percent {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #16a085;
+}
+
+.goal-progress {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #697a75;
+  text-align: center;
+}
+
+.goal-tip {
+  margin-top: 10rpx;
+  font-size: 21rpx;
+  line-height: 1.45;
+  color: #7b8a86;
+  text-align: center;
+  white-space: normal;
+}
+
+.goal-punch-btn {
+  margin-top: auto;
+  height: 52rpx;
+  border-radius: 999rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.goal-punch-btn.active {
+  background: #16a085;
+  color: #ffffff;
+}
+
+.goal-punch-btn.inactive {
+  background: #eef1ef;
+  color: #93a09b;
+}
+
+.goal-add-card {
+  align-items: center;
+  justify-content: center;
+  border: 2rpx dashed #c9dad4;
+  box-shadow: none;
+  background: linear-gradient(180deg, #fcfdfc 0%, #f4f8f6 100%);
+}
+
+.goal-add-mark {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  border: 2rpx dashed #c9dad4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16a085;
+  font-size: 42rpx;
+  background: #ffffff;
+  margin-bottom: 14rpx;
+}

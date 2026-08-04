@@ -1,0 +1,65 @@
+.goal-child-card {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+  margin-top: 24rpx;
+  background: linear-gradient(180deg, #fffaf0 0%, #fff7ea 100%);
+}
+
+.goal-child-avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  margin-right: 20rpx;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.goal-child-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.goal-child-label {
+  font-size: 21rpx;
+  color: #7b8a86;
+}
+
+.goal-child-name {
+  margin-top: 6rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #1f2d2a;
+}
+
+.goal-child-meta {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #7b8a86;
+}
+
+.goal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+}
+
+.goal-list-card {
+  display: flex;
+  align-items: center;
+  padding: 22rpx;
+}
+
+.goal-list-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  margin-left: 16rpx;
+}
+
+.action-link {
+  margin-left: 16rpx;
+}

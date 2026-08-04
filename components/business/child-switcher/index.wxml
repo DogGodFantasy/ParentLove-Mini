@@ -1,0 +1,15 @@
+<scroll-view class="child-scroll" scroll-x enable-flex>
+  <view
+    wx:for="{{list}}"
+    wx:key="id"
+    class="child-card {{item.id == currentId ? 'active' : ''}}"
+    data-id="{{item.id}}"
+    bindtap="onSelect"
+  >
+    <image class="child-avatar-image" src="{{item.avatarSrc}}" mode="aspectFill"></image>
+    <view class="child-name">{{item.name}}</view>
+    <view class="child-meta">{{item.ageLabel || item.age || ''}} · {{item.grade || ''}}</view>
+    <view class="child-tag">{{item.currentFocus || item.tag || '本周关注'}}</view>
+  </view>
+  <slot></slot>
+</scroll-view>

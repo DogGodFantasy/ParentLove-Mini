@@ -1,0 +1,14 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <page-nav title="我的报告" subtitle="回看每一周的成长痕迹" fallbackUrl="/pages/profile/index"></page-nav>
+    <view class="section-block plain-list">
+      <view wx:for="{{list}}" wx:key="id" class="plain-list-item" bindtap="onTapItem">
+        <view>
+          <view class="plain-list-title">{{item.title}}</view>
+          <view class="plain-list-desc">{{item.rangeLabel}}</view>
+        </view>
+        <view class="plain-list-desc">></view>
+      </view>
+    </view>
+  </view>
+</view>

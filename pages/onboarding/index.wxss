@@ -1,0 +1,87 @@
+.onboarding-card {
+  padding: 34rpx 28rpx 30rpx;
+}
+
+.onboarding-title {
+  font-size: 42rpx;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #1f2d2a;
+}
+
+.onboarding-desc {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.7;
+  color: #667873;
+}
+
+.field-block {
+  margin-top: 28rpx;
+}
+
+.field-label {
+  margin-bottom: 14rpx;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #35564d;
+}
+
+.form-input {
+  width: 100%;
+  height: 88rpx;
+  padding: 0 20rpx;
+  border-radius: 18rpx;
+  background: #f4f8f6;
+  font-size: 26rpx;
+  line-height: 88rpx;
+  color: #1f2d2a;
+}
+
+.avatar-grid {
+  display: flex;
+  gap: 20rpx;
+}
+
+.avatar-card {
+  flex: 1;
+  padding: 24rpx 18rpx 18rpx;
+  border-radius: 28rpx;
+  background: #f4f8f6;
+  border: 2rpx solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-card.active {
+  background: #eef8f4;
+  border-color: #bfe6db;
+}
+
+.avatar-image {
+  width: 180rpx;
+  height: 180rpx;
+}
+
+.avatar-label {
+  margin-top: 16rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2b4741;
+}
+
+.error-text {
+  margin-top: 22rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #bf5d49;
+}
+
+.submit-pill {
+  margin-top: 30rpx;
+}
+
+.submit-pill.disabled {
+  opacity: 0.7;
+}

@@ -1,0 +1,9 @@
+<view class="safe-page">
+  <view class="page-shell">
+    <view class="launch-card card-surface">
+      <view class="launch-spinner"></view>
+      <view class="launch-title">正在准备中</view>
+      <view class="launch-desc">{{message}}</view>
+    </view>
+  </view>
+</view>

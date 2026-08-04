@@ -1,0 +1,1 @@
+<view class="app-card {{customClass}}"><slot /></view>

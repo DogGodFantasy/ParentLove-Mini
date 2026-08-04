@@ -1,0 +1,5 @@
+<view class="ai-card">
+  <view class="title">{{title || ('和 AI 聊聊' + childName)}}</view>
+  <view class="desc">{{desc}}</view>
+  <button class="btn" bindtap="onStart">{{buttonText || '和 AI 说说'}}</button>
+</view>

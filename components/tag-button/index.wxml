@@ -1,0 +1,1 @@
+<view class="tag {{active ? 'active' : ''}}" bindtap="onTap">{{text}}</view>

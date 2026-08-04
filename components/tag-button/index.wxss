@@ -1,0 +1,2 @@
+.tag { display: inline-flex; align-items: center; height: 64rpx; padding: 0 24rpx; border-radius: 999rpx; background: #fff; border: 1rpx solid #efe7dc; font-size: 26rpx; color: #6f675f; }
+.tag.active { background: #2ea896; color: #fff; border-color: #2ea896; }

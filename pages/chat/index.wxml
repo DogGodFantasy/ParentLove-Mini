@@ -1,0 +1,22 @@
+<view class="chat-page">
+  <view class="chat-hero">
+    <view class="chat-title">和 AI 聊聊</view>
+    <view class="chat-subtitle">温暖陪伴 · 科学建议 · 随时倾听</view>
+  </view>
+  <view class="child-bar">{{childText}}</view>
+
+  <view class="chat-list">
+    <view wx:for="{{messages}}" wx:key="id" class="row {{item.role}}">
+      <view class="bubble {{item.role}}">{{item.text}}</view>
+    </view>
+    <view class="prompt-list">
+      <view wx:for="{{quickPrompts}}" wx:key="*this" class="prompt" data-text="{{item}}" bindtap="onTapPrompt">{{item}}</view>
+    </view>
+  </view>
+
+  <view class="input-wrap">
+    <input class="input" placeholder="输入你想说的话..." value="{{inputValue}}" bindinput="onInput" />
+    <view class="send" bindtap="onSend">➤</view>
+  </view>
+  <view class="chat-tip">AI 回答仅供参考，不替代专业心理或医疗建议</view>
+</view>

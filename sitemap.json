@@ -1,0 +1,9 @@
+{
+  "desc": "Parent Love Mini Program sitemap",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}
